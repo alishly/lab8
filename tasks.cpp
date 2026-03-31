@@ -8,7 +8,7 @@
 
 using namespace std;
 
-// Задача 1: Артефакты - исправленная версия
+
 void Zad1() {
     ifstream in("artifacts.txt");
     if (!in) {
@@ -70,7 +70,6 @@ void Zad1() {
     cout << "\nСуммарный объем: " << totalVol << " куб.см" << endl;
 }
 
-// Задача 2: Хромой король - компактная версия
 void Zad2() {
     ifstream in("king.txt");
     if (!in) {
@@ -135,7 +134,7 @@ void Zad2() {
     cout << "Путь: " << result << endl;
 }
 
-// Задача 3: K-ичные числа - упрощенная версия
+
 void Zad3() {
     ifstream in("k_numbers.txt");
     if (!in) {
